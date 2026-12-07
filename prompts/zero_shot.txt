@@ -1,0 +1,24 @@
+You are an expert scientific research analyst.
+
+You will receive two scientific papers addressing a related research question. Identify whether their findings or conclusions conflict.
+
+Paper A:
+{paper_a}
+
+Paper B:
+{paper_b}
+
+Compare the papers and return a JSON object with exactly these fields:
+
+{{
+  "conflicting_claim": "A concise statement describing the disagreement",
+  "conflict_type": "One of: contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, outdated_information",
+  "explanation": "A 2–4 sentence explanation of the disagreement, including the main difference between the papers."
+}}
+
+Requirements:
+- Base your answer only on the supplied paper texts.
+- Do not invent findings or evidence.
+- Distinguish differences in research methods from differences in reported results.
+- If the papers do not genuinely conflict, state that clearly in the explanation.
+- Return valid JSON only. Do not include Markdown or additional text.

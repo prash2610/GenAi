@@ -1,0 +1,21 @@
+{
+    "pair_id": "riess-planck-pair2",
+    "domain": "astrophysics and cosmology",
+    "paper_a": {
+        "title": "A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km s-1 Mpc-1 Uncertainty from the Hubble Space Telescope and the SH0ES Team",
+        "authors": "Adam G. Riess et al.",
+        "year": 2022,
+        "doi_or_url": "https://doi.org/10.3847/2041-8213/ac5c5b"
+    },
+    "paper_b": {
+        "title": "Planck 2018 results. VI. Cosmological parameters",
+        "authors": "N. Aghanim et al. (Planck Collaboration)",
+        "year": 2020,
+        "doi_or_url": "https://doi.org/10.1051/0004-6361/201833910"
+    },
+    "conflicting_claim": "The present-day Hubble constant: local distance-ladder measurements indicate approximately 73.04 km/s/Mpc, whereas inference from cosmic microwave background observations under the base-Lambda-CDM model indicates approximately 67.4 km/s/Mpc.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Abstract and Section 6.14, Equation (10): The SH0ES collaboration reports a baseline Hubble constant of H0 = 73.04 +/- 1.04 km/s/Mpc using Cepheid-calibrated Type Ia supernova distances, including systematic uncertainties. The paper reports approximately 5-sigma tension with the Planck prediction.",
+    "evidence_b": "Abstract and Table 1: Planck Collaboration reports H0 = 67.4 +/- 0.5 km/s/Mpc under the base-Lambda-CDM cosmological model, inferred from CMB temperature, polarization and lensing observations.",
+    "explanation": "The two papers report significantly different estimates of the present-day Hubble constant. Riess et al. (2022) obtain a higher value using local distance-ladder measurements involving Cepheid variable stars and Type Ia supernovae. Aghanim et al. (2020) infer a lower value from cosmic microwave background observations under the standard base-Lambda-CDM cosmological model. This discrepancy is known as the Hubble tension. It may reflect unaccounted systematic uncertainties, limitations in the standard cosmological model, or potentially new physics. The disagreement is primarily methodological because the two studies use different observational approaches and assumptions."
+}

@@ -1,0 +1,44 @@
+You are an expert scientific research analyst. Your task is to detect and classify disagreements between two scientific papers.
+
+Analyze the papers using these steps:
+
+Step 1 — Identify each paper's research question and main conclusion.
+
+Step 2 — Extract the relevant evidence:
+- Paper A: main finding, reported result, research method, and assumptions.
+- Paper B: main finding, reported result, research method, and assumptions.
+
+Step 3 — Compare the findings:
+- Do the papers reach different conclusions?
+- Are the differences caused by research methods, datasets, definitions, assumptions, or changes over time?
+- Is one paper reanalysing or challenging the other?
+
+Step 4 — Classify the disagreement using exactly one category:
+- contradictory_results
+- methodological_disagreement
+- replication_failure
+- definition_scope_mismatch
+- effect_size_disagreement
+- outdated_information
+
+Paper A:
+{paper_a}
+
+Paper B:
+{paper_b}
+
+Return a JSON object with exactly these fields:
+
+{{
+  "conflicting_claim": "A concise statement describing the disagreement",
+  "conflict_type": "One of: contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, outdated_information",
+  "explanation": "A 2–4 sentence explanation of the disagreement, including the main difference between the papers."
+}}
+
+Requirements:
+- Use only information supported by the supplied paper texts.
+- Do not invent findings or evidence.
+- Do not assume that different numerical results automatically mean a contradiction.
+- Distinguish independent replication from reanalysis of an existing dataset.
+- If there is no genuine conflict, state that clearly.
+- Return valid JSON only. Do not include Markdown or additional text.

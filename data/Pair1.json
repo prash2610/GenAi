@@ -1,0 +1,22 @@
+
+{
+  "pair_id": "vuldeepecker-pair1",
+  "domain": "computer science - software security",
+  "paper_a": {
+    "title": "VulDeePecker: A Deep Learning-Based System for Vulnerability Detection",
+    "authors": "Zhen Li et al.",
+    "year": 2018,
+    "doi_or_url": "https://doi.org/10.14722/ndss.2018.23158"
+  },
+  "paper_b": {
+    "title": "Deep Learning based Vulnerability Detection: Are We There Yet?",
+    "authors": "Saikat Chakraborty, Rahul Krishna, Yangruibo Ding, Baishakhi Ray",
+    "year": 2022,
+    "doi_or_url": "https://doi.org/10.1109/TSE.2021.3087402"
+  },
+  "conflicting_claim": "Deep learning-based vulnerability detection systems can achieve high performance in controlled evaluations and generalize effectively to real-world software versus their performance degrading substantially when evaluated under realistic vulnerability prediction conditions.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section IV-D, Table II: VulDeePecker achieves an F1-score of 85.4% on the HY-ALL dataset. Table V reports an F1-score of 90.5% on the BE-SEL dataset. These results demonstrate promising performance under the paper's evaluation setup.",
+  "evidence_b": "Section VI-A, Table 6(b): When the pretrained VulDeePecker model is evaluated on the ReVeal real-world dataset, its F1-score drops to 12.18%. Section VI-A also reports an F1-score of 14.27% on FFMPeg+Qemu. Section VI-B, Table IV, identifies substantial data duplication introduced by preprocessing as one of the methodological problems.",
+  "explanation": "Li et al. (2018) demonstrate that VulDeePecker can achieve promising vulnerability detection performance using code gadgets and a BLSTM neural network. Chakraborty et al. (2022) subsequently evaluate existing deep-learning vulnerability detection approaches under more realistic conditions and find that VulDeePecker's performance drops substantially. They identify data duplication, unrealistic class distributions, and models learning irrelevant code artifacts as important contributing factors. Thus, the disagreement primarily concerns the reliability and generalizability of the original evaluation results rather than whether deep learning can detect vulnerabilities at all."
+}

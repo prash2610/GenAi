@@ -1,0 +1,31 @@
+ABSTRACT
+We present cosmological parameter results from the ﬁnal full-mission Planck measurements of the cosmic microwave background (CMB) an-
+isotropies, combining information from the temperature and polarization maps and the lensing reconstruction. Compared to the 2015 results,
+improved measurements of large-scale polarization allow the reionization optical depth to be measured with higher precision, leading to signiﬁ-
+cant gains in the precision of other correlated parameters. Improved modelling of the small-scale polarization leads to more robust constraints on
+many parameters, with residual modelling uncertainties estimated to aﬀect them only at the 0.5 σ level. We ﬁnd good consistency with the standard
+spatially-ﬂat 6-parameter ΛCDM cosmology having a power-law spectrum of adiabatic scalar perturbations (denoted “base ΛCDM” in this paper),
+from polarization, temperature, and lensing, separately and in combination. A combined analysis gives dark matter density Ωch2 = 0.120 ± 0.001,
+baryon density Ωbh2 = 0.0224 ± 0.0001, scalar spectral index ns = 0.965 ± 0.004, and optical depth τ = 0.054 ± 0.007 (in this abstract we quote
+68 % conﬁdence regions on measured parameters and 95 % on upper limits). The angular acoustic scale is measured to 0.03 % precision, with
+100θ∗= 1.0411 ± 0.0003. These results are only weakly dependent on the cosmological model and remain stable, with somewhat increased errors,
+in many commonly considered extensions. Assuming the base-ΛCDM cosmology, the inferred (model-dependent) late-Universe parameters are:
+Hubble constant H0 = (67.4±0.5) km s−1Mpc−1; matter density parameter Ωm = 0.315±0.007; and matter ﬂuctuation amplitude σ8 = 0.811±0.006.
+We ﬁnd no compelling evidence for extensions to the base-ΛCDM model. Combining with baryon acoustic oscillation (BAO) measurements (and
+considering single-parameter extensions) we constrain the eﬀective extra relativistic degrees of freedom to be Neﬀ= 2.99±0.17, in agreement with
+the Standard Model prediction Neﬀ= 3.046, and ﬁnd that the neutrino mass is tightly constrained to P mν < 0.12 eV. The CMB spectra continue
+to prefer higher lensing amplitudes than predicted in base ΛCDM at over 2 σ, which pulls some parameters that aﬀect the lensing amplitude away
+from the ΛCDM model; however, this is not supported by the lensing reconstruction or (in models that also change the background geometry)
+BAO data. The joint constraint with BAO measurements on spatial curvature is consistent with a ﬂat universe, ΩK = 0.001±0.002. Also combining
+with Type Ia supernovae (SNe), the dark-energy equation of state parameter is measured to be w0 = −1.03 ± 0.03, consistent with a cosmological
+constant. We ﬁnd no evidence for deviations from a purely power-law primordial spectrum, and combining with data from BAO, BICEP2, and
+Keck Array data, we place a limit on the tensor-to-scalar ratio r0.002 < 0.06. Standard big-bang nucleosynthesis predictions for the helium and
+deuterium abundances for the base-ΛCDM cosmology are in excellent agreement with observations. The Planck base-ΛCDM results are in good
+agreement with BAO, SNe, and some galaxy lensing observations, but in slight tension with the Dark Energy Survey’s combined-probe results
+including galaxy clustering (which prefers lower ﬂuctuation amplitudes or matter density parameters), and in signiﬁcant, 3.6 σ, tension with local
+measurements of the Hubble constant (which prefer a higher value). Simple model extensions that can partially resolve these tensions are not
+favoured by the Planck data.
+Key words. Cosmology: observations – Cosmology: theory – Cosmic background radiation – cosmological parameters
+∗Corresponding author: G. Efstathiou, gpe@ast.cam.ac.uk
+†Corresponding author: S. Galli, gallis@iap.fr
+‡Corresponding author: A. Lewis, antony@cosmologist.info

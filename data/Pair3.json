@@ -1,0 +1,22 @@
+
+{
+  "pair_id": "violent-games-aggression-pair3",
+  "domain": "psychology",
+  "paper_a": {
+    "title": "Violent video game engagement is not associated with adolescents' aggressive behaviour: evidence from a registered report",
+    "authors": "Andrew K. Przybylski and Netta Weinstein",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.1098/rsos.171474"
+  },
+  "paper_b": {
+    "title": "The Question of Violent Video Games and Aggression: Testing Statistical and Methodological Issues of Null Effects Using Data From an Open-Access Case Study",
+    "authors": "Andreas Miles-Novelo and Craig A. Anderson",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1002/ab.70042"
+  },
+  "conflicting_claim": "Whether violent video game engagement is associated with aggressive behaviour in adolescents: the original study reports no meaningful association, whereas a later reanalysis of its dataset reports evidence of an association after changing measurement and statistical procedures.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract and Section 3.2.1 (Primary analysis): The study examined 1,004 British adolescents using a preregistered analysis plan. It reported a semi-partial effect of r = 0.01 (95% coincidence interval: -0.08 to 0.10) and concluded that the association between violent video game engagement and aggressive behaviour was statistically and practically insignificant.",
+  "evidence_b": "Abstract, Present Research, Results, and Discussion: The authors reanalysed the publicly available dataset from Przybylski and Weinstein (2019). They identified concerns about the aggression measure, the coding of violent game exposure, and excessive statistical controls. Using corrected and alternative measures and revised statistical analyses, they reported evidence supporting an association between violent video game engagement and aggressive behaviour.",
+  "explanation": "The two papers reach different conclusions about the relationship between violent video game engagement and adolescent aggression. Przybylski and Weinstein (2019) report no meaningful association based on their preregistered analysis. Miles-Novelo and Anderson (2025) reanalyse the same dataset and argue that measurement weaknesses and inappropriate statistical controls contributed to the original null result. Their revised analyses report evidence of an association. This is primarily a methodological disagreement because the later paper challenges the original study's operationalisation and statistical procedures rather than presenting an independent replication with new participants."
+}
